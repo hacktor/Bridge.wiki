@@ -1,8 +1,9 @@
 # Signal IRC Telegram gateway wiki
 
 ## configuration options
+### signal
 ```
-signal => phone
+       => phone
 Phone number of the signal bot as registered by signal-cli
 
        => gid
@@ -35,8 +36,8 @@ Directory where attachments are downloaded by the signal-cli program. By default
 
        => url
 The url from which the attachments can be downloaded
-
-telegram
+```
+### telegram
        => token
        => chat_id
        => forward
