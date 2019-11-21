@@ -2,7 +2,7 @@
 
 ## configuration options
 ### signal
-```
+
        => phone
 Phone number of the signal bot as registered by signal-cli
 
@@ -36,7 +36,7 @@ Directory where attachments are downloaded by the signal-cli program. By default
 
        => url
 The url from which the attachments can be downloaded
-```
+
 ### telegram
 ```
        => token
