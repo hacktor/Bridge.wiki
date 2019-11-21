@@ -38,13 +38,16 @@ Directory where attachments are downloaded by the signal-cli program. By default
 The url from which the attachments can be downloaded
 ```
 ### telegram
+```
        => token
        => chat_id
        => forward
        => debug
        => attachments
        => url
-irc
+```
+### irc
+```
        => node
        => channel
        => nick
@@ -56,7 +59,9 @@ irc
        => maxmsg
        => infile
        => debug
-twitter
+```
+###twitter
+```
        => consumer_key
        => consumer_secret
        => token
