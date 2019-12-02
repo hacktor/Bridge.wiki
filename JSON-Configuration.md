@@ -42,7 +42,6 @@ Directory where attachments are downloaded by the signal-cli program. By default
 The url from which the attachments can be downloaded
 
 ### telegram
-```
        => token
 Api token of the telegram bot. Ask @BotFather in telegram.
 
@@ -64,7 +63,7 @@ Directory where the webhook puts attachments into
        => url
 
 Full url to where downloaded attachments kan be downloaded
-```
+
 ### irc
 ```
        => node
