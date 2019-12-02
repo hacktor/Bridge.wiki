@@ -94,11 +94,18 @@ File tailed by hermod; new messages from signal and telegram go here and are rel
 Debug messages go here
 
 ### twitter
-```
+
        => consumer_key
        => consumer_secret
        => token
        => token_secret
+You need to create a twitter app to get these values for accessing the twitter api
+
        => screen_names
+Twitter handles to follow
+
+       => tags
+Twitter tags to follow
+
        => tick
-```
+Time between twitter queries
