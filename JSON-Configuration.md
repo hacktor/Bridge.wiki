@@ -1,6 +1,10 @@
 # Signal IRC Telegram gateway wiki
 
 ## configuration options
+### common
+
+       => notify
+Script to call when errors occur; can be any executable script
 ### signal
 
        => phone
