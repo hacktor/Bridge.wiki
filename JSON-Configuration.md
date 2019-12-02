@@ -42,42 +42,57 @@ Directory where attachments are downloaded by the signal-cli program. By default
 The url from which the attachments can be downloaded
 
 ### telegram
+
        => token
 Api token of the telegram bot. Ask @BotFather in telegram.
 
        => chat_id
-
 The chat_id of the telegram group
+
        => forward
-
 If telegram->forward is defined, messages from other telegram channels/groups that were forwarded to the group are interpreted and forwarded to the irc and signal groups
+
        => db
-
 Path to an sqlite3 database file used of members of the telegram group
+
        => debug
-
 logfile where received message body from the webhook are written
+
        => attachments
-
 Directory where the webhook puts attachments into
-       => url
 
+       => url
 Full url to where downloaded attachments kan be downloaded
 
 ### irc
-```
+
        => node
+irc server hostname, e.g. irc.freenode.net
+
        => channel
+irc channel, e.g. #bitcoin
+
        => nick
        => password
        => ident
+(Fake) username on local machine
+
        => ircname
+Long username
+
        => port
        => UseSSL
+0 or 1
+
        => maxmsg
+Messages with length exceeding maxmsg will be split into chunks of maxmsg
+
        => infile
+File tailed by hermod; new messages from signal and telegram go here and are relayed to irc
+
        => debug
-```
+Debug messages go here
+
 ### twitter
 ```
        => consumer_key
