@@ -1,1 +1,1 @@
-[JSON Configuration](https://github.com/hacktor/signal-irc-telegram-gateway/wiki/JSON-Configuration)
+[JSON Configuration](https://github.com/Piratenpartij/signal-irc-telegram-gateway/wiki/JSON-Configuration)
